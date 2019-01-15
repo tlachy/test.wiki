@@ -1,8 +1,6 @@
 ## Auto
 
-579 cm delka
-202 cm sirka
-193 cm vyska
+579 cm delka x 202 cm sirka x 193 cm vyska
 
 ## Jedalny stul:    
 
