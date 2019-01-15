@@ -1,3 +1,9 @@
+## Auto
+
+579 cm delka
+202 cm sirka
+193 cm vyska
+
 ## Jedalny stul:    
 
 302.26 cm (delka) x 99.06 cm (sirka) x 76.2 cm (vyska)    
