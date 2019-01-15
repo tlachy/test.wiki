@@ -4,6 +4,10 @@ U HS portalu se mi libi, ze terasa a vnitrni parkety jsou v jedne rovine
 
 https://www.google.com/imgres?imgurl=https%3A%2F%2Fwww.senk-okna.cz%2Fi1%2F0331%2Fzdvizne-posuvne-dvere-hs-portal.jpg&imgrefurl=https%3A%2F%2Fwww.senk-okna.cz%2Fcz%2Fzdvizne-posuvne-dvere-hs-portal-wp000331.html&docid=2fUPxg4PA9ba6M&tbnid=qCR-JkJYOO6ttM%3A&vet=10ahUKEwiT2qa11_DfAhUMDSwKHV0kAS8QMwhdKCIwIg..i&w=1800&h=1200&client=firefox-b-ab&bih=574&biw=1119&q=hs%20portal&ved=0ahUKEwiT2qa11_DfAhUMDSwKHV0kAS8QMwhdKCIwIg&iact=mrc&uact=8
 
+## Rohovy HS portal???
+
+https://www.okna.eu/otazky-a-odpovedi
+
 ## Auto
 
 579 cm delka x 202 cm sirka x 193 cm vyska
